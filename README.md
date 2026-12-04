@@ -100,10 +100,10 @@ I’m always open to **collaborating on innovative projects**, **discussing tech
 
 ## Recent activity :zap:
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#77](https://github.com/jomjol/AI-on-the-edge-device-docs/pull/77) in [jomjol/AI-on-the-edge-device-docs](https://github.com/jomjol/AI-on-the-edge-device-docs)
-2. 🗣 Commented on [#1092](https://github.com/midea-lan/midea-local/issues/1092#issuecomment-7227769996) in [midea-lan/midea-local](https://github.com/midea-lan/midea-local)
-3. 🗣 Commented on [#1091](https://github.com/midea-lan/midea-local/issues/1091#issuecomment-7227765061) in [midea-lan/midea-local](https://github.com/midea-lan/midea-local)
-4. 🔒 Closed issue [#115](https://github.com/magicdude4eva/ha-eg-austria/issues/115) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+1. 🚀 Published release [v0.2.2](https://github.com/magicdude4eva/ha-eg-austria/releases/tag/0.2.2) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+2. 🎉 Merged PR [#120](https://github.com/magicdude4eva/ha-eg-austria/pull/120) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+3. 💪 Opened PR [#120](https://github.com/magicdude4eva/ha-eg-austria/pull/120) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+4. 🔒 Closed issue [#118](https://github.com/magicdude4eva/ha-eg-austria/issues/118) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
 <!--END_SECTION:activity-->
 
 ## Blog posts
