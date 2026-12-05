@@ -100,10 +100,10 @@ I’m always open to **collaborating on innovative projects**, **discussing tech
 
 ## Recent activity :zap:
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v0.2.2](https://github.com/magicdude4eva/ha-eg-austria/releases/tag/0.2.2) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
-2. 🎉 Merged PR [#120](https://github.com/magicdude4eva/ha-eg-austria/pull/120) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
-3. 💪 Opened PR [#120](https://github.com/magicdude4eva/ha-eg-austria/pull/120) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
-4. 🔒 Closed issue [#118](https://github.com/magicdude4eva/ha-eg-austria/issues/118) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+1. 🗣 Commented on [#1275](https://github.com/alexpfau/calendar-card-pro/issues/1275#issuecomment-7444319425) in [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro)
+2. ❗ Opened issue [#1275](https://github.com/alexpfau/calendar-card-pro/issues/1275) in [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro)
+3. 🚀 Published release [v0.2.2](https://github.com/magicdude4eva/ha-eg-austria/releases/tag/0.2.2) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+4. 🎉 Merged PR [#120](https://github.com/magicdude4eva/ha-eg-austria/pull/120) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
 <!--END_SECTION:activity-->
 
 ## Blog posts
