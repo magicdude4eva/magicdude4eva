@@ -108,11 +108,11 @@ I’m always open to **collaborating on innovative projects**, **discussing tech
 
 ## Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Reading a LoRaWAN-only water meter with an ESP32-CAM and a 3D-printed cap](https://www.naschenweng.eu/2026/12/06/esp32-cam-water-meter-reader-zenner-edc/)
 - [Energiegemeinschaft EG Austria: Günstiger Ökostrom aus der Region – auch ohne eigene PV-Anlage](https://www.naschenweng.eu/2025/06/05/energiegemeinschaft-eg-austria-gunstiger-okostrom-aus-der-region-auch-ohne-eigene-pv-anlage/)
 - [📅 Sync ICS Feeds to Your CalDAV Calendar with Emojis, Deduplication, and Docker](https://www.naschenweng.eu/2025/03/29/%f0%9f%93%85-sync-ics-feeds-to-your-caldav-calendar-with-emojis-deduplication-and-docker/)
 - [Get 3 years of Xbox Game Pass Ultimate for under $3/month &lpar;€85 for 3 years&rpar;](https://www.naschenweng.eu/2021/12/20/get-3-years-of-xbox-game-pass-ultimate-for-under-3-month-e85-for-3-years/)
 - [Carts full of bling bling – Glitter Mining with VVS and CRO](https://www.naschenweng.eu/2021/11/28/carts-full-of-bling-bling-glitter-mining-with-vvs-and-cro/)
-- [Own your own Blockchain NFT-domain forever](https://www.naschenweng.eu/2021/11/15/owning-your-own-block-chain-nft-domain-forever/)
 <!-- BLOG-POST-LIST:END -->
 
 
