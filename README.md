@@ -100,10 +100,10 @@ I’m always open to **collaborating on innovative projects**, **discussing tech
 
 ## Recent activity :zap:
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#165](https://github.com/noctalia-dev/luciole/issues/165#issuecomment-7486304245) in [noctalia-dev/luciole](https://github.com/noctalia-dev/luciole)
-2. 🗣 Commented on [#1275](https://github.com/alexpfau/calendar-card-pro/issues/1275#issuecomment-7444319425) in [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro)
-3. ❗ Opened issue [#1275](https://github.com/alexpfau/calendar-card-pro/issues/1275) in [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro)
-4. 🚀 Published release [v0.2.2](https://github.com/magicdude4eva/ha-eg-austria/releases/tag/0.2.2) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+1. 💪 Opened PR [#4934](https://github.com/Gathin23/cleanyourtv/pull/4934) in [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv)
+2. 🗣 Commented on [#165](https://github.com/noctalia-dev/luciole/issues/165#issuecomment-7486304245) in [noctalia-dev/luciole](https://github.com/noctalia-dev/luciole)
+3. 🗣 Commented on [#1275](https://github.com/alexpfau/calendar-card-pro/issues/1275#issuecomment-7444319425) in [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro)
+4. ❗ Opened issue [#1275](https://github.com/alexpfau/calendar-card-pro/issues/1275) in [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro)
 <!--END_SECTION:activity-->
 
 ## Blog posts
