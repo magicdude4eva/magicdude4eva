@@ -100,10 +100,10 @@ I’m always open to **collaborating on innovative projects**, **discussing tech
 
 ## Recent activity :zap:
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#132](https://github.com/magicdude4eva/ha-eg-austria/pull/132) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
-2. 🚀 Published release [v0.2.4](https://github.com/magicdude4eva/ha-eg-austria/releases/tag/0.2.4) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
-3. 🎉 Merged PR [#131](https://github.com/magicdude4eva/ha-eg-austria/pull/131) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
-4. 💪 Opened PR [#131](https://github.com/magicdude4eva/ha-eg-austria/pull/131) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+1. 🚀 Published release [0.2.5](https://github.com/magicdude4eva/ha-eg-austria/releases/tag/0.2.5) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+2. 🎉 Merged PR [#133](https://github.com/magicdude4eva/ha-eg-austria/pull/133) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+3. 💪 Opened PR [#133](https://github.com/magicdude4eva/ha-eg-austria/pull/133) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+4. 🔒 Closed issue [#105](https://github.com/magicdude4eva/ha-eg-austria/issues/105) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
 <!--END_SECTION:activity-->
 
 ## Blog posts
