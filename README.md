@@ -100,10 +100,10 @@ I’m always open to **collaborating on innovative projects**, **discussing tech
 
 ## Recent activity :zap:
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#2621](https://github.com/its-me-prash/vwgroup-connect-ha/issues/2621) in [its-me-prash/vwgroup-connect-ha](https://github.com/its-me-prash/vwgroup-connect-ha)
-2. 🎉 Merged PR [#3986](https://github.com/sinelaw/fresh/pull/3986) in [sinelaw/fresh](https://github.com/sinelaw/fresh)
-3. ❗ Opened issue [#2615](https://github.com/its-me-prash/vwgroup-connect-ha/issues/2615) in [its-me-prash/vwgroup-connect-ha](https://github.com/its-me-prash/vwgroup-connect-ha)
-4. ❗ Opened issue [#2477](https://github.com/its-me-prash/vwgroup-connect-ha/issues/2477) in [its-me-prash/vwgroup-connect-ha](https://github.com/its-me-prash/vwgroup-connect-ha)
+1. 💪 Opened PR [#132](https://github.com/magicdude4eva/ha-eg-austria/pull/132) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+2. 🚀 Published release [v0.2.4](https://github.com/magicdude4eva/ha-eg-austria/releases/tag/0.2.4) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+3. 🎉 Merged PR [#131](https://github.com/magicdude4eva/ha-eg-austria/pull/131) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+4. 💪 Opened PR [#131](https://github.com/magicdude4eva/ha-eg-austria/pull/131) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
 <!--END_SECTION:activity-->
 
 ## Blog posts
