@@ -100,10 +100,10 @@ I’m always open to **collaborating on innovative projects**, **discussing tech
 
 ## Recent activity :zap:
 <!--START_SECTION:activity-->
-1. 🚀 Published release [0.2.5](https://github.com/magicdude4eva/ha-eg-austria/releases/tag/0.2.5) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
-2. 🎉 Merged PR [#133](https://github.com/magicdude4eva/ha-eg-austria/pull/133) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
-3. 💪 Opened PR [#133](https://github.com/magicdude4eva/ha-eg-austria/pull/133) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
-4. 🔒 Closed issue [#105](https://github.com/magicdude4eva/ha-eg-austria/issues/105) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+1. ❗ Opened issue [#5708](https://github.com/prusa3d/Prusa-Firmware-Buddy/issues/5708) in [prusa3d/Prusa-Firmware-Buddy](https://github.com/prusa3d/Prusa-Firmware-Buddy)
+2. 🚀 Published release [0.2.5](https://github.com/magicdude4eva/ha-eg-austria/releases/tag/0.2.5) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+3. 🎉 Merged PR [#133](https://github.com/magicdude4eva/ha-eg-austria/pull/133) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+4. 💪 Opened PR [#133](https://github.com/magicdude4eva/ha-eg-austria/pull/133) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
 <!--END_SECTION:activity-->
 
 ## Blog posts
