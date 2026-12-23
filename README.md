@@ -100,10 +100,10 @@ I’m always open to **collaborating on innovative projects**, **discussing tech
 
 ## Recent activity :zap:
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#9](https://github.com/magicdude4eva/github-rewind/pull/9) in [magicdude4eva/github-rewind](https://github.com/magicdude4eva/github-rewind)
-2. 💪 Opened PR [#9](https://github.com/magicdude4eva/github-rewind/pull/9) in [magicdude4eva/github-rewind](https://github.com/magicdude4eva/github-rewind)
-3. 🎉 Merged PR [#8](https://github.com/magicdude4eva/github-rewind/pull/8) in [magicdude4eva/github-rewind](https://github.com/magicdude4eva/github-rewind)
-4. 💪 Opened PR [#8](https://github.com/magicdude4eva/github-rewind/pull/8) in [magicdude4eva/github-rewind](https://github.com/magicdude4eva/github-rewind)
+1. 🗣 Commented on [#2076](https://github.com/its-me-prash/vwgroup-connect-ha/issues/2076#issuecomment-7988281151) in [its-me-prash/vwgroup-connect-ha](https://github.com/its-me-prash/vwgroup-connect-ha)
+2. ❗ Opened issue [#9](https://github.com/mrtzjpg/EV-Cockpit/issues/9) in [mrtzjpg/EV-Cockpit](https://github.com/mrtzjpg/EV-Cockpit)
+3. ℹ️ Labeled issue [#9](https://github.com/mrtzjpg/EV-Cockpit/issues/9) in [mrtzjpg/EV-Cockpit](https://github.com/mrtzjpg/EV-Cockpit)
+4. ℹ️ Labeled issue [#8](https://github.com/mrtzjpg/EV-Cockpit/issues/8) in [mrtzjpg/EV-Cockpit](https://github.com/mrtzjpg/EV-Cockpit)
 <!--END_SECTION:activity-->
 
 ## Blog posts
