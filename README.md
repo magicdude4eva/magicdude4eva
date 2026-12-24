@@ -100,10 +100,10 @@ I’m always open to **collaborating on innovative projects**, **discussing tech
 
 ## Recent activity :zap:
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/magicdude4eva/darkest-morning/pull/2) in [magicdude4eva/darkest-morning](https://github.com/magicdude4eva/darkest-morning)
-2. 💪 Opened PR [#2](https://github.com/magicdude4eva/darkest-morning/pull/2) in [magicdude4eva/darkest-morning](https://github.com/magicdude4eva/darkest-morning)
-3. 🎉 Merged PR [#1](https://github.com/magicdude4eva/darkest-morning/pull/1) in [magicdude4eva/darkest-morning](https://github.com/magicdude4eva/darkest-morning)
-4. 💪 Opened PR [#1](https://github.com/magicdude4eva/darkest-morning/pull/1) in [magicdude4eva/darkest-morning](https://github.com/magicdude4eva/darkest-morning)
+1. 🎉 Merged PR [#3568](https://github.com/SukramJ/aiohomematic/pull/3568) in [SukramJ/aiohomematic](https://github.com/SukramJ/aiohomematic)
+2. 🗣 Commented on [#3568](https://github.com/SukramJ/aiohomematic/pull/3568#issuecomment-8029104667) in [SukramJ/aiohomematic](https://github.com/SukramJ/aiohomematic)
+3. 💪 Opened PR [#3568](https://github.com/SukramJ/aiohomematic/pull/3568) in [SukramJ/aiohomematic](https://github.com/SukramJ/aiohomematic)
+4. ❗ Opened issue [#1483](https://github.com/SukramJ/homematicip_local/issues/1483) in [SukramJ/homematicip_local](https://github.com/SukramJ/homematicip_local)
 <!--END_SECTION:activity-->
 
 ## Blog posts
