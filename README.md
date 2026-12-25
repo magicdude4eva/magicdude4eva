@@ -100,10 +100,10 @@ I’m always open to **collaborating on innovative projects**, **discussing tech
 
 ## Recent activity :zap:
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3568](https://github.com/SukramJ/aiohomematic/pull/3568) in [SukramJ/aiohomematic](https://github.com/SukramJ/aiohomematic)
-2. 🗣 Commented on [#3568](https://github.com/SukramJ/aiohomematic/pull/3568#issuecomment-8029104667) in [SukramJ/aiohomematic](https://github.com/SukramJ/aiohomematic)
-3. 💪 Opened PR [#3568](https://github.com/SukramJ/aiohomematic/pull/3568) in [SukramJ/aiohomematic](https://github.com/SukramJ/aiohomematic)
-4. ❗ Opened issue [#1483](https://github.com/SukramJ/homematicip_local/issues/1483) in [SukramJ/homematicip_local](https://github.com/SukramJ/homematicip_local)
+1. 🗣 Commented on [#9](https://github.com/mrtzjpg/EV-Cockpit/issues/9#issuecomment-8063103143) in [mrtzjpg/EV-Cockpit](https://github.com/mrtzjpg/EV-Cockpit)
+2. 🎉 Merged PR [#3568](https://github.com/SukramJ/aiohomematic/pull/3568) in [SukramJ/aiohomematic](https://github.com/SukramJ/aiohomematic)
+3. 🗣 Commented on [#3568](https://github.com/SukramJ/aiohomematic/pull/3568#issuecomment-8029104667) in [SukramJ/aiohomematic](https://github.com/SukramJ/aiohomematic)
+4. 💪 Opened PR [#3568](https://github.com/SukramJ/aiohomematic/pull/3568) in [SukramJ/aiohomematic](https://github.com/SukramJ/aiohomematic)
 <!--END_SECTION:activity-->
 
 ## Blog posts
