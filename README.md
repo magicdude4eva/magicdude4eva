@@ -100,10 +100,10 @@ I’m always open to **collaborating on innovative projects**, **discussing tech
 
 ## Recent activity :zap:
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#18](https://github.com/CachyOS/pacman/pull/18) in [CachyOS/pacman](https://github.com/CachyOS/pacman)
-2. 🗣 Commented on [#682](https://github.com/topgrade-rs/topgrade/issues/682#issuecomment-8091594055) in [topgrade-rs/topgrade](https://github.com/topgrade-rs/topgrade)
-3. 🗣 Commented on [#9](https://github.com/mrtzjpg/EV-Cockpit/issues/9#issuecomment-8063103143) in [mrtzjpg/EV-Cockpit](https://github.com/mrtzjpg/EV-Cockpit)
-4. 🎉 Merged PR [#3568](https://github.com/SukramJ/aiohomematic/pull/3568) in [SukramJ/aiohomematic](https://github.com/SukramJ/aiohomematic)
+1. 🗣 Commented on [#344](https://github.com/FrameworkComputer/SoftwareFirmwareIssueTracker/issues/344#issuecomment-8099485724) in [FrameworkComputer/SoftwareFirmwareIssueTracker](https://github.com/FrameworkComputer/SoftwareFirmwareIssueTracker)
+2. ℹ️ Labeled issue [#344](https://github.com/FrameworkComputer/SoftwareFirmwareIssueTracker/issues/344) in [FrameworkComputer/SoftwareFirmwareIssueTracker](https://github.com/FrameworkComputer/SoftwareFirmwareIssueTracker)
+3. ❗ Opened issue [#344](https://github.com/FrameworkComputer/SoftwareFirmwareIssueTracker/issues/344) in [FrameworkComputer/SoftwareFirmwareIssueTracker](https://github.com/FrameworkComputer/SoftwareFirmwareIssueTracker)
+4. 🗣 Commented on [#682](https://github.com/topgrade-rs/topgrade/issues/682#issuecomment-8097681814) in [topgrade-rs/topgrade](https://github.com/topgrade-rs/topgrade)
 <!--END_SECTION:activity-->
 
 ## Blog posts
