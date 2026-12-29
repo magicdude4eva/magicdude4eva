@@ -100,10 +100,10 @@ I’m always open to **collaborating on innovative projects**, **discussing tech
 
 ## Recent activity :zap:
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#21](https://github.com/magicdude4eva/calendar-sync/pull/21) in [magicdude4eva/calendar-sync](https://github.com/magicdude4eva/calendar-sync)
-2. 💪 Opened PR [#21](https://github.com/magicdude4eva/calendar-sync/pull/21) in [magicdude4eva/calendar-sync](https://github.com/magicdude4eva/calendar-sync)
-3. 🎉 Merged PR [#20](https://github.com/magicdude4eva/calendar-sync/pull/20) in [magicdude4eva/calendar-sync](https://github.com/magicdude4eva/calendar-sync)
-4. 💪 Opened PR [#20](https://github.com/magicdude4eva/calendar-sync/pull/20) in [magicdude4eva/calendar-sync](https://github.com/magicdude4eva/calendar-sync)
+1. 🗣 Commented on [#344](https://github.com/FrameworkComputer/SoftwareFirmwareIssueTracker/issues/344#issuecomment-8188512007) in [FrameworkComputer/SoftwareFirmwareIssueTracker](https://github.com/FrameworkComputer/SoftwareFirmwareIssueTracker)
+2. 🗣 Commented on [#2174](https://github.com/MBombeck/HealthLog/issues/2174#issuecomment-8184353518) in [MBombeck/HealthLog](https://github.com/MBombeck/HealthLog)
+3. 🎉 Merged PR [#21](https://github.com/magicdude4eva/calendar-sync/pull/21) in [magicdude4eva/calendar-sync](https://github.com/magicdude4eva/calendar-sync)
+4. 💪 Opened PR [#21](https://github.com/magicdude4eva/calendar-sync/pull/21) in [magicdude4eva/calendar-sync](https://github.com/magicdude4eva/calendar-sync)
 <!--END_SECTION:activity-->
 
 ## Blog posts
