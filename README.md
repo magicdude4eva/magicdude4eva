@@ -100,10 +100,10 @@ I’m always open to **collaborating on innovative projects**, **discussing tech
 
 ## Recent activity :zap:
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#117](https://github.com/Bestbow35/rackward/pull/117) in [Bestbow35/rackward](https://github.com/Bestbow35/rackward)
-2. ❗ Opened issue [#95](https://github.com/Bestbow35/rackward/issues/95) in [Bestbow35/rackward](https://github.com/Bestbow35/rackward)
-3. 🗣 Commented on [#344](https://github.com/FrameworkComputer/SoftwareFirmwareIssueTracker/issues/344#issuecomment-8188512007) in [FrameworkComputer/SoftwareFirmwareIssueTracker](https://github.com/FrameworkComputer/SoftwareFirmwareIssueTracker)
-4. 🗣 Commented on [#2174](https://github.com/MBombeck/HealthLog/issues/2174#issuecomment-8184353518) in [MBombeck/HealthLog](https://github.com/MBombeck/HealthLog)
+1. 💪 Opened PR [#135](https://github.com/Bestbow35/rackward/pull/135) in [Bestbow35/rackward](https://github.com/Bestbow35/rackward)
+2. 🗣 Commented on [#165](https://github.com/noctalia-dev/luciole/issues/165#issuecomment-8265806933) in [noctalia-dev/luciole](https://github.com/noctalia-dev/luciole)
+3. 💪 Opened PR [#133](https://github.com/Bestbow35/rackward/pull/133) in [Bestbow35/rackward](https://github.com/Bestbow35/rackward)
+4. 💪 Opened PR [#132](https://github.com/Bestbow35/rackward/pull/132) in [Bestbow35/rackward](https://github.com/Bestbow35/rackward)
 <!--END_SECTION:activity-->
 
 ## Blog posts
