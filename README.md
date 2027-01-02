@@ -100,10 +100,10 @@ I’m always open to **collaborating on innovative projects**, **discussing tech
 
 ## Recent activity :zap:
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#4166](https://github.com/jomjol/AI-on-the-edge-device/pull/4166#issuecomment-8288921664) in [jomjol/AI-on-the-edge-device](https://github.com/jomjol/AI-on-the-edge-device)
-2. 💪 Opened PR [#152](https://github.com/Bestbow35/rackward/pull/152) in [Bestbow35/rackward](https://github.com/Bestbow35/rackward)
-3. 🗣 Commented on [#123](https://github.com/magicdude4eva/ha-eg-austria/issues/123#issuecomment-8285883479) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
-4. 🗣 Commented on [#76](https://github.com/magicdude4eva/ha-eg-austria/issues/76#issuecomment-8285883158) in [magicdude4eva/ha-eg-austria](https://github.com/magicdude4eva/ha-eg-austria)
+1. 🗣 Commented on [#147](https://github.com/Bestbow35/rackward/issues/147#issuecomment-8299680852) in [Bestbow35/rackward](https://github.com/Bestbow35/rackward)
+2. 🚀 Published release [v1.2.0](https://github.com/magicdude4eva/pihole-unbound-redis-failover/releases/tag/v1.2.0) in [magicdude4eva/pihole-unbound-redis-failover](https://github.com/magicdude4eva/pihole-unbound-redis-failover)
+3. 🎉 Merged PR [#8](https://github.com/magicdude4eva/pihole-unbound-redis-failover/pull/8) in [magicdude4eva/pihole-unbound-redis-failover](https://github.com/magicdude4eva/pihole-unbound-redis-failover)
+4. 💪 Opened PR [#8](https://github.com/magicdude4eva/pihole-unbound-redis-failover/pull/8) in [magicdude4eva/pihole-unbound-redis-failover](https://github.com/magicdude4eva/pihole-unbound-redis-failover)
 <!--END_SECTION:activity-->
 
 ## Blog posts
